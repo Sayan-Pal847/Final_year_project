@@ -1,0 +1,25 @@
+# MongoDB Configuration
+# Option 1: Local MongoDB (requires MongoDB installed)
+MONGO_URI=mongodb://localhost:27017
+
+# Option 2: MongoDB Atlas (cloud) - Replace with your Atlas connection string
+# MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/careercraft?retryWrites=true&w=majority
+
+# Database
+DATABASE_NAME=careercraft
+
+# JWT Settings
+SECRET_KEY=your-secret-key-change-this-in-production
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+
+# API Settings
+API_V1_STR=/api/v1
+PROJECT_NAME=CareerCraft Backend
+
+# File Upload Settings
+MAX_FILE_SIZE=10485760
+ALLOWED_FILE_TYPES=.pdf,.doc,.docx
+
+# External API Keys
+OPENAI_API_KEY=your-openai-api-key-here
